@@ -1,7 +1,7 @@
 url: https://bot.celestia.rest/api/health
-status: up
-code: 200
-responseTime: 449
-lastUpdated: 2026-11-30T04:01:14.505Z
+status: down
+code: 530
+responseTime: 52
+lastUpdated: 2026-11-30T14:17:32.411Z
 startTime: 2026-05-20T04:30:45.529Z
 generator: Upptime <https://github.com/upptime/upptime>
