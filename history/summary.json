@@ -22,17 +22,17 @@
     "url": "https://bot.celestia.rest/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/bot.celestia.rest.ico",
     "slug": "bot",
-    "status": "down",
-    "uptime": "90.79%",
-    "uptimeDay": "92.65%",
-    "uptimeWeek": "98.95%",
-    "uptimeMonth": "93.81%",
-    "uptimeYear": "90.79%",
-    "time": 1087,
-    "timeDay": 5186,
-    "timeWeek": 1674,
-    "timeMonth": 2401,
-    "timeYear": 1087,
+    "status": "up",
+    "uptime": "90.69%",
+    "uptimeDay": "68.71%",
+    "uptimeWeek": "95.53%",
+    "uptimeMonth": "93.02%",
+    "uptimeYear": "90.69%",
+    "time": 1117,
+    "timeDay": 6154,
+    "timeWeek": 2316,
+    "timeMonth": 2551,
+    "timeYear": 1117,
     "dailyMinutesDown": {
       "2026-05-23": 115,
       "2026-06-09": 174,
@@ -76,7 +76,7 @@
       "2026-11-30": 582,
       "2026-12-10": 277,
       "2026-12-09": 619,
-      "2026-12-22": 106
+      "2026-12-22": 451
     }
   },
   {
